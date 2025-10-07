@@ -1,0 +1,11 @@
+{
+  "drying_machine": {
+    "state": {
+      "cooling_status": false,
+      "fan_hot_status": true,
+      "heater_status": true,
+      "process_status": "Drying",
+      "temperature": "55.70"
+    }
+  }
+}
